@@ -79,4 +79,4 @@ pipeline files they cite.
 
 ## License
 
-Research Use License; see [`LICENSE`](LICENSE).
+MIT License; see [`LICENSE`](LICENSE).
